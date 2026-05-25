@@ -1,0 +1,5 @@
+Product Name : pens
+Product ID   : P101
+Cost Price   : 100
+Selling Price: 120
+Quantity     : 150

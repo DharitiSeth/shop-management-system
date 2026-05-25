@@ -1,0 +1,4 @@
+Employee Name : anish
+Employee ID   : E1
+Salary        : 25000
+Total Employees: 10

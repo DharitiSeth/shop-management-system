@@ -1,0 +1,5 @@
+Product Name : 7
+Product ID   : P102
+Cost Price   : 100
+Selling Price: 150
+Quantity     : 130
